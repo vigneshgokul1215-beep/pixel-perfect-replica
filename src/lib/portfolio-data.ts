@@ -1,6 +1,6 @@
 import restaurantScreenshot from "@/assets/restaurant-screenshot.webp.asset.json";
 import taskImage from "@/assets/task-management-board.png.asset.json";
-import ragImage from "@/assets/knowledge-library.webp.asset.json";
+import ragImage from "@/assets/rag-hub-document-search.png.asset.json";
 import chipcommScreenshot from "@/assets/chipcomm25-screenshot.webp.asset.json";
 
 export const contact = {
@@ -54,8 +54,8 @@ export const projects = [
     slug: "rag-hub",
     image: ragImage.url,
     imageAlt:
-      "Illustrative photograph of library shelves representing document retrieval and knowledge search",
-    imageCaption: "Illustrative image · Metin Ozer / Unsplash",
+      "Illustrative photograph of a highlighted project document beside a laptop displaying a document discussion",
+    imageCaption: "Illustrative image",
   },
   {
     title: "ChipComm’25 Symposium Website",
