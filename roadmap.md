@@ -7,3 +7,10 @@
 - [x] Replace all four screenshot spaces with live-site captures or labeled repository previews; verify their display.
 - [x] Replace Task Management repository preview with a relevant internet image and verify it.
 - [x] Replace RAG-Hub repository preview with a relevant internet image and verify it.
+
+## Compact modern revision
+
+- [x] Tighten typography, spacing, and hero to fit desktop/laptop viewports.
+- [x] Add contrasting dark section while preserving content, images, links, and existing controls.
+- [x] Replace skill categories and marquee with a keyboard-accessible project skill explorer.
+- [x] Test exact project skill sets and verify desktop/mobile layouts and navigation.

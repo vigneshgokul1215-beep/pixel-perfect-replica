@@ -36,3 +36,4 @@ use the editor.
 - Keep the portfolio as one index route with section anchors because the requested experience is explicitly a single scrolling page.
 - Keep portfolio content in a browser-safe data module, with all theme persistence, clocks, cursor movement, and GSAP initialization inside effects to preserve SSR safety.
 - Express the editorial theme and interactive variants through global semantic tokens and the shared Button component to keep both themes consistent.
+- Keep project skill sets in a pure data module and render them through an accessible tab explorer with roving focus so mouse and keyboard selections share the same behavior.

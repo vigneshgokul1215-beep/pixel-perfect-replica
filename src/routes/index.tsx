@@ -20,25 +20,9 @@ import {
   Copy,
   Check,
 } from "lucide-react";
-import {
-  siOpenjdk,
-  siSpringboot,
-  siMysql,
-  siGithubactions,
-  siHtml5,
-  siCss,
-  siJavascript,
-  siGit,
-  siGithub,
-  siPostman,
-  siIntellijidea,
-  siPython,
-  siLangchain,
-  siGooglegemini,
-} from "simple-icons";
 import { Button } from "@/components/ui/button";
+import { SkillExplorer } from "@/components/SkillExplorer";
 import portraitAsset from "@/assets/portfolio-portrait.webp.asset.json";
-import { legacyToolLogos } from "@/lib/legacy-tool-logos";
 import {
   contact,
   sections,
@@ -46,7 +30,6 @@ import {
   services,
   processSteps,
   experience,
-  skillGroups,
   formatIST,
 } from "@/lib/portfolio-data";
 
@@ -66,25 +49,6 @@ export const Route = createFileRoute("/")({
   }),
   component: Index,
 });
-
-const logos = {
-  "VS Code": legacyToolLogos.vscode,
-  "AWS EC2": legacyToolLogos.aws,
-  Java: siOpenjdk,
-  "Spring Boot": siSpringboot,
-  MySQL: siMysql,
-  "GitHub Actions": siGithubactions,
-  HTML: siHtml5,
-  CSS: siCss,
-  JavaScript: siJavascript,
-  Git: siGit,
-  GitHub: siGithub,
-  Postman: siPostman,
-  "IntelliJ IDEA": siIntellijidea,
-  Python: siPython,
-  LangChain: siLangchain,
-  Gemini: siGooglegemini,
-};
 
 function ExternalLink({
   href,
@@ -152,10 +116,6 @@ function Portrait({ about = false }: { about?: boolean }) {
           width={960}
           height={1280}
         />
-      </div>
-      <div className="portrait-note mono">
-        <span>{about ? "THE PERSON BEHIND THE WORK" : "DESIGNER. DEVELOPER. BUILDER."}</span>
-        <span>↗</span>
       </div>
     </div>
   );
@@ -495,7 +455,7 @@ function Index() {
       <main id="top" inert={menuOpen}>
         <section className="hero container" aria-label="Introduction">
           <div className="hero-meta mono">
-            <span>Vignesh G / Independent designer & developer</span>
+            <span>Vignesh G</span>
             <span className="availability">
               <span className="availability-dot" />
               Available for select projects
@@ -552,12 +512,8 @@ function Index() {
             <Portrait />
           </div>
           <div className="hero-facts mono">
-            <span>
-              <span className="accent">01</span>Java / Spring Boot
-            </span>
-            <span>
-              <span className="accent">02</span>Web design and development
-            </span>
+            <span>Java / Spring Boot</span>
+            <span>Web design and development</span>
             <span>
               <MapPin />
               Chennai, India
@@ -565,57 +521,62 @@ function Index() {
           </div>
         </section>
 
-        <section id="work" className="section container">
-          <SectionHeading index="01" name="Work">
-            <span className="work-heading">
-              <span>
-                Selected <em>work.</em>
-              </span>
-              <span className="mono muted">2025 — 2026 / 04 projects</span>
-            </span>
-          </SectionHeading>
-          <div className="project-stack">
-            {projects.map((project, i) => (
-              <article className="project-card" key={project.slug}>
-                <a
-                  className="project-image"
-                  href={project.url}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  aria-label={`Open ${project.title} ${project.label.toLowerCase()}`}
-                >
-                  <div className="project-image-content">
-                    <img
-                      className="project-screenshot"
-                      src={project.image}
-                      alt={project.imageAlt}
-                      loading="lazy"
-                    />
-                  </div>
-                  <span className="project-image-caption mono">{project.imageCaption}</span>
-                  <span className="view-case mono">View case ↗</span>
-                </a>
-                <div className="project-copy">
-                  <span className="mono muted">Project 0{i + 1} / 04</span>
-                  <h3>{project.title}</h3>
-                  <p className="project-summary">{project.summary}</p>
-                  <p className="project-description">{project.description}</p>
-                  <div className="project-tags">
-                    {project.tags.map((tag) => (
-                      <span key={tag} className="tag mono muted">
-                        {tag}
-                      </span>
-                    ))}
-                  </div>
-                  <ExternalLink href={project.url} className="project-link">
-                    {project.label}
-                  </ExternalLink>
-                </div>
-              </article>
-            ))}
+        <section id="work" className="section work-section">
+          <div className="work-header-band">
+            <div className="container">
+              <SectionHeading index="01" name="Work">
+                <span className="work-heading">
+                  <span>
+                    Selected <em>work.</em>
+                  </span>
+                </span>
+              </SectionHeading>
+            </div>
           </div>
-          <div className="more-work">
-            <ExternalLink href={contact.github}>More work on GitHub</ExternalLink>
+          <div className="container work-content">
+            <div className="project-stack">
+              {projects.map((project, i) => (
+                <article className="project-card" key={project.slug}>
+                  <a
+                    className="project-image"
+                    href={project.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label={`Open ${project.title} ${project.label.toLowerCase()}`}
+                  >
+                    <div className="project-image-content">
+                      <img
+                        className="project-screenshot"
+                        src={project.image}
+                        alt={project.imageAlt}
+                        loading="lazy"
+                      />
+                    </div>
+                    <span className="project-image-caption mono">{project.imageCaption}</span>
+                    <span className="view-case mono">View case ↗</span>
+                  </a>
+                  <div className="project-copy">
+                    <span className="mono muted">Project 0{i + 1} / 04</span>
+                    <h3>{project.title}</h3>
+                    <p className="project-summary">{project.summary}</p>
+                    <p className="project-description">{project.description}</p>
+                    <div className="project-tags">
+                      {project.tags.map((tag) => (
+                        <span key={tag} className="tag mono muted">
+                          {tag}
+                        </span>
+                      ))}
+                    </div>
+                    <ExternalLink href={project.url} className="project-link">
+                      {project.label}
+                    </ExternalLink>
+                  </div>
+                </article>
+              ))}
+            </div>
+            <div className="more-work">
+              <ExternalLink href={contact.github}>More work on GitHub</ExternalLink>
+            </div>
           </div>
         </section>
 
@@ -736,56 +697,7 @@ function Index() {
           <SectionHeading index="06" name="Skills">
             Skills <em>and tools.</em>
           </SectionHeading>
-          <div>
-            {skillGroups.map(([category, skills]) => (
-              <div className="skill-row" key={category}>
-                <span className="skill-category mono">{category}</span>
-                <div className="skill-tiles">
-                  {skills.map((skill) => {
-                    const logo = Object.prototype.hasOwnProperty.call(logos, skill)
-                      ? logos[skill as keyof typeof logos]
-                      : undefined;
-                    return (
-                      <div key={skill} className={`skill-tile ${logo ? "" : "no-logo"}`}>
-                        {logo && (
-                          <svg viewBox="0 0 24 24" role="img" aria-label={`${skill} logo`}>
-                            <path d={logo.path} />
-                          </svg>
-                        )}
-                        <span>{skill}</span>
-                      </div>
-                    );
-                  })}
-                </div>
-              </div>
-            ))}
-          </div>
-          <div className="marquee" aria-hidden="true">
-            <div className="marquee-track">
-              {[0, 1].map((repeat) => (
-                <span key={repeat}>
-                  {[
-                    "Java",
-                    "Spring Boot",
-                    "MySQL",
-                    "AWS EC2",
-                    "HTML",
-                    "CSS",
-                    "JavaScript",
-                    "Python",
-                    "LangChain",
-                    "GitHub Actions",
-                    "Git",
-                    "Postman",
-                  ].map((name) => (
-                    <span key={name} className="mono">
-                      {name} <span className="accent">/</span>
-                    </span>
-                  ))}
-                </span>
-              ))}
-            </div>
-          </div>
+          <SkillExplorer />
         </section>
 
         <section id="contact" className="section contact container">

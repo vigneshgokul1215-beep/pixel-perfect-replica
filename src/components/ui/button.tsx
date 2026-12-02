@@ -9,6 +9,7 @@ const buttonVariants = cva(
   {
     variants: {
       variant: {
+        skillTab: "skill-project-tab",
         editorial: "editorial-button editorial-primary",
         bordered: "editorial-button editorial-secondary",
         text: "editorial-link",
