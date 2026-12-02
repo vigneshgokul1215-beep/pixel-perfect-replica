@@ -1,4 +1,5 @@
 <!-- LOVABLE:BEGIN -->
+
 > [!IMPORTANT]
 > This project is connected to [Lovable](https://lovable.dev). Avoid rewriting
 > published git history — force pushing, or rebasing/amending/squashing commits
@@ -27,4 +28,11 @@ use the editor.
   `LOVABLE_API_KEY`. When Lovable does not provide one, users can bring their
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
+
 <!-- LOVABLE:END -->
+
+## Portfolio architecture
+
+- Keep the portfolio as one index route with section anchors because the requested experience is explicitly a single scrolling page.
+- Keep portfolio content in a browser-safe data module, with all theme persistence, clocks, cursor movement, and GSAP initialization inside effects to preserve SSR safety.
+- Express the editorial theme and interactive variants through global semantic tokens and the shared Button component to keep both themes consistent.
