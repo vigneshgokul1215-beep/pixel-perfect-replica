@@ -1,8 +1,3 @@
-import restaurantScreenshot from "@/assets/restaurant-screenshot.webp.asset.json";
-import taskImage from "@/assets/task-management-board.png.asset.json";
-import ragImage from "@/assets/rag-hub-document-search.png.asset.json";
-import chipcommScreenshot from "@/assets/chipcomm25-screenshot.webp.asset.json";
-
 export const contact = {
   email: "vigneshg1512@gmail.com",
   whatsapp: "https://wa.me/918148318349",
@@ -23,7 +18,7 @@ export const projects = [
     label: "Live site",
     url: "https://horizon-five-navy.vercel.app/",
     slug: "restaurant-website",
-    image: restaurantScreenshot.url,
+    image: "/images/restaurant-screenshot.webp",
     imageAlt: "Casa Oliva restaurant website with its pasta photograph and reservation navigation",
     imageCaption: "Live website",
   },
@@ -37,7 +32,7 @@ export const projects = [
     label: "View repository",
     url: "https://github.com/vigneshrmkec27/springboot-cicd",
     slug: "task-management-system",
-    image: taskImage.url,
+    image: "/images/task-management-board.png",
     imageAlt:
       "Illustrative photograph of a laptop displaying a task management board on a desk beside a window",
     imageCaption: "Illustrative image",
@@ -52,7 +47,7 @@ export const projects = [
     label: "View repository",
     url: "https://github.com/vigneshrmkec27/RAG-Hub",
     slug: "rag-hub",
-    image: ragImage.url,
+    image: "/images/rag-hub-document-search.png",
     imageAlt:
       "Illustrative photograph of a highlighted project document beside a laptop displaying a document discussion",
     imageCaption: "Illustrative image",
@@ -67,7 +62,7 @@ export const projects = [
     label: "Live website",
     url: "https://chipcomm25.web.app/",
     slug: "chipcomm25",
-    image: chipcommScreenshot.url,
+    image: "/images/chipcomm25-screenshot.webp",
     imageAlt: "ChipComm’25 symposium website with the college name, event branding, and navigation",
     imageCaption: "Live website",
   },

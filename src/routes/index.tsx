@@ -22,7 +22,7 @@ import {
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { SkillExplorer } from "@/components/SkillExplorer";
-import portraitAsset from "@/assets/portfolio-portrait.webp.asset.json";
+import { SafeImage } from "@/components/SafeImage";
 import {
   contact,
   sections,
@@ -109,8 +109,8 @@ function Portrait({ about = false }: { about?: boolean }) {
   return (
     <div className={about ? "about-portrait" : "hero-portrait"}>
       <div className="portrait-frame">
-        <img
-          src={portraitAsset.url}
+        <SafeImage
+          src="/images/portfolio-portrait.webp"
           alt="Portrait of Vignesh G."
           loading={about ? "lazy" : "eager"}
           width={960}
@@ -545,7 +545,7 @@ function Index() {
                     aria-label={`Open ${project.title} ${project.label.toLowerCase()}`}
                   >
                     <div className="project-image-content">
-                      <img
+                      <SafeImage
                         className="project-screenshot"
                         src={project.image}
                         alt={project.imageAlt}
