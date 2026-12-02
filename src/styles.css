@@ -921,8 +921,9 @@ em {
 .work-header-band .section-index {
   color: var(--paper);
 }
+.work-header-band h2,
 .work-header-band em {
-  color: var(--accent);
+  color: var(--paper);
 }
 .work-content {
   padding-top: 32px;

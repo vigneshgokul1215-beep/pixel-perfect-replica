@@ -1,5 +1,5 @@
 import restaurantScreenshot from "@/assets/restaurant-screenshot.webp.asset.json";
-import taskImage from "@/assets/task-planning.webp.asset.json";
+import taskImage from "@/assets/task-management-board.png.asset.json";
 import ragImage from "@/assets/knowledge-library.webp.asset.json";
 import chipcommScreenshot from "@/assets/chipcomm25-screenshot.webp.asset.json";
 
@@ -39,8 +39,8 @@ export const projects = [
     slug: "task-management-system",
     image: taskImage.url,
     imageAlt:
-      "Illustrative photograph of a Kanban task board with tasks arranged by progress and priority",
-    imageCaption: "Illustrative image · cottonbro studio / Pexels",
+      "Illustrative photograph of a laptop displaying a task management board on a desk beside a window",
+    imageCaption: "Illustrative image",
   },
   {
     title: "RAG-Hub",

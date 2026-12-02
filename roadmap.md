@@ -14,3 +14,8 @@
 - [x] Add contrasting dark section while preserving content, images, links, and existing controls.
 - [x] Replace skill categories and marquee with a keyboard-accessible project skill explorer.
 - [x] Test exact project skill sets and verify desktop/mobile layouts and navigation.
+
+## Task Management image and Work contrast
+
+- [x] Replace the Task Management image with the uploaded laptop task-board photo.
+- [x] Verify the complete Selected work heading contrasts with its background in both themes.
