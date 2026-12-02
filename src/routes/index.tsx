@@ -585,10 +585,14 @@ function Index() {
                   aria-label={`Open ${project.title} ${project.label.toLowerCase()}`}
                 >
                   <div className="project-image-content">
-                    <span className="project-image-number mono muted">0{i + 1} / 04</span>
-                    <span className="project-image-caption mono">Screenshot coming soon.</span>
-                    <span className="project-image-category mono muted">{project.category}</span>
+                    <img
+                      className="project-screenshot"
+                      src={project.image}
+                      alt={project.imageAlt}
+                      loading="lazy"
+                    />
                   </div>
+                  <span className="project-image-caption mono">{project.imageCaption}</span>
                   <span className="view-case mono">View case ↗</span>
                 </a>
                 <div className="project-copy">
