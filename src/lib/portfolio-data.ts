@@ -1,6 +1,6 @@
 import restaurantScreenshot from "@/assets/restaurant-screenshot.webp.asset.json";
-import taskScreenshot from "@/assets/task-management-screenshot.webp.asset.json";
-import ragScreenshot from "@/assets/rag-hub-screenshot.webp.asset.json";
+import taskImage from "@/assets/task-planning.webp.asset.json";
+import ragImage from "@/assets/knowledge-library.webp.asset.json";
 import chipcommScreenshot from "@/assets/chipcomm25-screenshot.webp.asset.json";
 
 export const contact = {
@@ -37,10 +37,10 @@ export const projects = [
     label: "View repository",
     url: "https://github.com/vigneshrmkec27/springboot-cicd",
     slug: "task-management-system",
-    image: taskScreenshot.url,
+    image: taskImage.url,
     imageAlt:
-      "Task Management System GitHub repository showing its backend, frontend, and CI/CD workflow",
-    imageCaption: "Repository preview",
+      "Illustrative photograph of a Kanban task board with tasks arranged by progress and priority",
+    imageCaption: "Illustrative image · cottonbro studio / Pexels",
   },
   {
     title: "RAG-Hub",
@@ -52,9 +52,10 @@ export const projects = [
     label: "View repository",
     url: "https://github.com/vigneshrmkec27/RAG-Hub",
     slug: "rag-hub",
-    image: ragScreenshot.url,
-    imageAlt: "RAG-Hub GitHub repository with its document querying features and technology stack",
-    imageCaption: "Repository preview",
+    image: ragImage.url,
+    imageAlt:
+      "Illustrative photograph of library shelves representing document retrieval and knowledge search",
+    imageCaption: "Illustrative image · Metin Ozer / Unsplash",
   },
   {
     title: "ChipComm’25 Symposium Website",
